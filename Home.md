@@ -1,0 +1,29 @@
+# About SOSSpringBoot Repository
+This contains SpringBoot application example. It contains REST controllers that communicates with MySQL with help of JPA.
+
+# Technologies Used
+1. Spring Boot
+1. JPA
+1. MySQL
+1. Maven
+1. Eclipse Neon
+
+# Configuration files
+1. com.sunilos.springboot.SOSApp.java
+1. application.properties
+ 
+# Test program
+Use Postman to test following REST APIs:
+1. http://localhost:8080/ : displays health of bean an says fit and fine
+1. http://localhost:8080/get/1 : returns marksheet of ID 1
+1. http://localhost:8080/search : returns list of marksheets
+1. http://localhost:8080/rollno/A1 : returns Marksheet of given A1 roll number
+1. http://localhost:8080/meritlist : returns merit list of students
+1. http://localhost:8080/delete/1 : deletes marksheet of given id
+1. http://localhost:8080/save : adds or updates a markhseet
+
+# Annotations Used
+1. @RestController Defines a controller
+1. @Service Defines a service bean
+1. @Repository Defines a DAO bean
+
