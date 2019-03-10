@@ -11,8 +11,8 @@ This contains SpringBoot application example. It contains REST controllers that 
 
 # Configuration files
 1. [com.sunilos.springboot.SOSApp.java](https://github.com/sunilos/SOSSpringBoot/blob/master/src/main/java/com/sunilos/springboot/SOSApp.java)
-1. application.properties
- 
+1. [application.properties](https://github.com/sunilos/SOSSpringBoot/blob/master/src/main/resources/application.properties)
+
 # Test program
 Use Postman to test following REST APIs:
 1. http://localhost:8080/ : displays health of bean an says fit and fine
