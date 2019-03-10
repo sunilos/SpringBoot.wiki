@@ -10,7 +10,7 @@ This contains SpringBoot application example. It contains REST controllers that 
 1. Tomcat default port 8080
 
 # Configuration files
-1.[com.sunilos.springboot.SOSApp.java](https://github.com/sunilos/SOSSpringBoot/blob/master/src/main/java/com/sunilos/springboot/SOSApp.java)
+1. [com.sunilos.springboot.SOSApp.java](https://github.com/sunilos/SOSSpringBoot/blob/master/src/main/java/com/sunilos/springboot/SOSApp.java)
 1. application.properties
  
 # Test program
