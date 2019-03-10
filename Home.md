@@ -7,6 +7,7 @@ This contains SpringBoot application example. It contains REST controllers that 
 1. MySQL
 1. Maven
 1. Eclipse Neon
+1. Tomcat default port 8080
 
 # Configuration files
 1. com.sunilos.springboot.SOSApp.java
