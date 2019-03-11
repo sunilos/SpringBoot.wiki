@@ -16,7 +16,7 @@ It starts the application.
 It contains database driver and hibernate parameters.
 
 # Test program
-Use Postman to test following REST APIs:
+Use [Postman](https://learning.getpostman.com/docs/postman/launching_postman/installation_and_updates/) to test following REST APIs:
 1. http://localhost:8080/Marksheet : displays health of bean an says fit and fine
 1. http://localhost:8080/Marksheet/get/1 : returns marksheet of ID 1
 1. http://localhost:8080/Marksheet/search : returns list of marksheets
