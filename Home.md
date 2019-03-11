@@ -11,17 +11,19 @@ This contains SpringBoot application example. It contains REST controller that c
 
 # Configuration files
 1. [com.sunilos.springboot.SOSApp.java](https://github.com/sunilos/SOSSpringBoot/blob/master/src/main/java/com/sunilos/springboot/SOSApp.java)
+It starts the application.
 1. [application.properties](https://github.com/sunilos/SOSSpringBoot/blob/master/src/main/resources/application.properties)
+It contains database driver and hibernate parameters.
 
 # Test program
 Use Postman to test following REST APIs:
-1. http://localhost:8080/ : displays health of bean an says fit and fine
-1. http://localhost:8080/get/1 : returns marksheet of ID 1
-1. http://localhost:8080/search : returns list of marksheets
-1. http://localhost:8080/rollno/A1 : returns Marksheet of given A1 roll number
-1. http://localhost:8080/meritlist : returns merit list of students
-1. http://localhost:8080/delete/1 : deletes marksheet of given id
-1. http://localhost:8080/save : adds or updates a markhseet
+1. http://localhost:8080/Marksheet : displays health of bean an says fit and fine
+1. http://localhost:8080/Marksheet/get/1 : returns marksheet of ID 1
+1. http://localhost:8080/Marksheet/search : returns list of marksheets
+1. http://localhost:8080/Marksheet/rollno/A1 : returns Marksheet of given A1 roll number
+1. http://localhost:8080/Marksheet/meritlist : returns merit list of students
+1. http://localhost:8080/Marksheet/delete/1 : deletes marksheet of given id
+1. http://localhost:8080/Marksheet/save : adds or updates a markhseet
 
 # Annotations Used
 1. @RestController Defines a controller
