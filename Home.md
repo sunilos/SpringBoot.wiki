@@ -1,5 +1,5 @@
 # About SOSSpringBoot Repository
-This contains SpringBoot application example. It contains REST controllers that communicates with MySQL with help of JPA.
+This contains SpringBoot application example. It contains REST controller that communicates with MySQL with help of JPA.
 
 # Technologies Used
 1. Spring Boot
