@@ -25,7 +25,7 @@ Use Postman to test following REST APIs:
 1. http://localhost:8080/Marksheet/delete/1 : deletes marksheet of given id
 1. http://localhost:8080/Marksheet/save : adds or updates a markhseet
 
-[Click here to download Postman ] (https://www.getpostman.com/downloads/) 
+[Click here to download Postman](https://www.getpostman.com/downloads/) 
 
 # Annotations Used
 1. @RestController Defines a controller
