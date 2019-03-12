@@ -19,6 +19,7 @@ This class is annotated by @SpringBootApplication annotation.   @SpringBootAppli
 By default, package of start-up class is taken as base package.  Since SOSApp.class exists in com.sunilos.springboot package so by default this package is taken as base package if @ComponentScan annotation is not specified.
 
 `@SpringBootApplication`
+
 `@ComponentScan(basePackages = { "com.sunilos.springboot" })`
 `public class SOSApp {`
 	`public static void main(String[] args) {`
