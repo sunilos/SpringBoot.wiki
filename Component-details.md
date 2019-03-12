@@ -28,3 +28,5 @@ We have created [MarksheetForm](https://github.com/sunilos/SOSSpringBoot/blob/ma
 It provides REST Web API to add, update, delete, get, and search Marksheet. It is created with help of @RestController annotation.  
 
 Here we have created [MarksheetCtl](https://github.com/sunilos/SOSSpringBoot/blob/master/src/main/java/com/sunilos/springboot/ctl/MarksheetCtl.java) rest controller.
+
+Controller performs business operations with help of Service classes.
