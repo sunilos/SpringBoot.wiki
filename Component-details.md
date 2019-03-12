@@ -16,7 +16,7 @@ Here we have created [MarksheetRespositoryInt](https://github.com/sunilos/SOSSpr
 1. @Transactional annotation is used to make this class transactional
 1. It uses DAO to manipulate database 
 
-Here we have created [MarksheetServiceInt](https://github.com/sunilos/SOSSpringBoot/blob/master/src/main/java/com/sunilos/springboot/service/MarksheetServiceInt.java) interface and its implementation class [MarksheetServiceImpl](https://github.com/sunilos/SOSSpringBoot/blob/master/src/main/java/com/sunilos/springboot/service/MarksheetServiceInt.java)
+Here we have created [MarksheetServiceInt](https://github.com/sunilos/SOSSpringBoot/blob/master/src/main/java/com/sunilos/springboot/service/MarksheetServiceInt.java) interface and its implementation class [MarksheetServiceImpl](https://github.com/sunilos/SOSSpringBoot/blob/master/src/main/java/com/sunilos/springboot/service/MarksheetServiceImpl.java)
 
 # Form Bean
 It is POJO bean. It binds Marksheet http request data and apply declarative input validations.  Data is bound with form bean when data is submitted to be added or updated in database.
