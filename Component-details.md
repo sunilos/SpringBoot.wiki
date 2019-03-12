@@ -18,9 +18,13 @@ Here we have created [MarksheetRespositoryInt](https://github.com/sunilos/SOSSpr
 
 Here we have created [MarksheetServiceInt](https://github.com/sunilos/SOSSpringBoot/blob/master/src/main/java/com/sunilos/springboot/service/MarksheetServiceInt.java) interface and its implementation class [MarksheetServiceImpl](https://github.com/sunilos/SOSSpringBoot/blob/master/src/main/java/com/sunilos/springboot/service/MarksheetServiceInt.java)
 
-#Form Bean
+# Form Bean
+It is POJO bean. It binds Marksheet http request data and apply declarative input validations.  Data is bound with form bean when data is submitted to be added or updated in database.
 
+We have created [MarksheetForm](https://github.com/sunilos/SOSSpringBoot/blob/master/src/main/java/com/sunilos/springboot/form/MarksheetForm.java
+) class and applied annotation for input validations.
 
-#REST Controller
- 
+# REST Controller
+It provides REST Web API to add, update, delete, get, and search Marksheet. It is created with help of @RestController annotation.  
 
+Here we have created [MarksheetCtl](https://github.com/sunilos/SOSSpringBoot/blob/master/src/main/java/com/sunilos/springboot/ctl/MarksheetCtl.java) rest controller.
