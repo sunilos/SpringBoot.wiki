@@ -30,3 +30,8 @@ It provides REST Web API to add, update, delete, get, and search Marksheet. It i
 Here we have created [MarksheetCtl](https://github.com/sunilos/SOSSpringBoot/blob/master/src/main/java/com/sunilos/springboot/ctl/MarksheetCtl.java) rest controller.
 
 Controller performs business operations with help of Service classes.
+
+# Sequence Diagram
+
+![Add Sequence Diagram](https://sites.google.com/site/rayssitespictures/_/rsrc/1552373688621/spring/SpringBootSquenceDiagram.png) 
+
