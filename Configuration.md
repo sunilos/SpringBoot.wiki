@@ -21,7 +21,8 @@ Start execution of your application by executing main class [SOSApp.java](https:
 
 This class is annotated by @SpringBootApplication annotation.   @SpringBootApplication makes this class spring boot start-up class.
 
-@ComponentScan annotation is used to specify base package to spring boot to auto discover beans and register with IOC container.
+@ComponentScan annotation is used to specify base package to spring boot to auto discover beans and register with IOC container. 
+
 By default, package of start-up class is taken as base package.  Since SOSApp.class exists in com.sunilos.springboot package so by default this package is taken as base package if @ComponentScan annotation is not specified.
 
 `@SpringBootApplication`
