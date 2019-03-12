@@ -1,5 +1,5 @@
 # Persistent Bean
-[Marksheet](https://github.com/sunilos/SOSSpringBoot/blob/master/src/main/java/com/sunilos/springboot/bean/Marksheet.java) POJO beans is created. It is made a persistent class using @Entity annotation. It is mapped with table using @Table annotation 
+[Marksheet](https://github.com/sunilos/SOSSpringBoot/blob/master/src/main/java/com/sunilos/springboot/bean/Marksheet.java) POJO beans is created. It is made persistent class using @Entity annotation. It is mapped with table using @Table annotation 
 
 # DAO (Data Access Object) class 
 
