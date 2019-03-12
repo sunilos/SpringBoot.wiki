@@ -9,9 +9,11 @@ Create Marksheet table using [db.sql](https://github.com/sunilos/SOSSpringBoot/b
 
 Change following entries in [application.properties](https://github.com/sunilos/SOSSpringBoot/blob/master/src/main/resources/application.properties) file 
 
-spring.datasource.url = jdbc:mysql://localhost:3306/demo_ors
-spring.datasource.username = root
-spring.datasource.password =password 
+`spring.datasource.url = jdbc:mysql://localhost:3306/demo_ors`
+
+`spring.datasource.username = root`
+
+`spring.datasource.password =password `
 
 # 3) Run application 
 
