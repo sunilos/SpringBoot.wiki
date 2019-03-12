@@ -4,6 +4,7 @@ This contains SpringBoot application example. It contains REST controller that c
 # Technologies Used
 1. Spring Boot
 1. JPA
+1. Hikari DataSource 
 1. MySQL
 1. Maven
 1. Eclipse Neon
