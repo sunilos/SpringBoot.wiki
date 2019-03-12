@@ -1,5 +1,5 @@
 # Persistent Bean
-[Marksheet](https://github.com/sunilos/SOSSpringBoot/blob/master/src/main/java/com/sunilos/springboot/bean/Marksheet.java) POJO beans is created. It is made persistent class using @Entity annotation. It is mapped with table using @Table annotation 
+[Marksheet](https://github.com/sunilos/SOSSpringBoot/blob/master/src/main/java/com/sunilos/springboot/bean/Marksheet.java) POJO bean is created. It is made persistent class using @Entity annotation. It is mapped with table using @Table annotation 
 
 # DAO (Data Access Object) class 
 
@@ -10,7 +10,7 @@
 
 Here we have created [MarksheetRespositoryInt](https://github.com/sunilos/SOSSpringBoot/blob/master/src/main/java/com/sunilos/springboot/dao/MarksheetRespositoryInt.java) dao interface by extends JpaRepository<Marksheet, Long> interface
 
-#Service 
+# Service 
 1. Service class contains business logic
 1. It handles transactions. 
 1. @Transactional annotation is used to make this class transactional
