@@ -28,11 +28,6 @@ Use [Postman](https://learning.getpostman.com/docs/postman/launching_postman/ins
 
 [Click here to download Postman](https://www.getpostman.com/downloads/) 
 
-# Annotations Used
-1. @RestController Defines a controller
-1. @Service Defines a service bean
-1. @Repository Defines a DAO bean
-
 # Configure and Run Project
 See #Import and Run project in Eclipse
 Read http://www.sunilos.com/Home/java-development-environment-setup/import-an-eclipse-project#TOC-Import-Eclipse-Project-from-GitHub
